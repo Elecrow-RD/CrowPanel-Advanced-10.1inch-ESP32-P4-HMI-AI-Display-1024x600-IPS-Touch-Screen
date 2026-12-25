@@ -10,8 +10,8 @@
 # ============================================================
 
 esphome:
-  name: advance-p4-10inch
-  friendly_name: Advance-P4-10inch
+  name: advance-p4-10.1inch
+  friendly_name: Advance-P4-10.1inch
 
   on_boot:
     priority: 200
@@ -93,7 +93,7 @@ wifi:
   password: !secret wifi_password
   reboot_timeout: 0s
   ap:
-    ssid: Advance-P4-10-Inch
+    ssid: Advance-P4-10.1-Inch
     password: "12345678"
 captive_portal:
 
